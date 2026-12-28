@@ -13,18 +13,18 @@
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <!-- HEADER: identidade da agência e navegação principal. -->
     <header class="cabecalho">
-        <div class="container barra">
+        <div class="container cabecalho__barra">
             <a class="logo" href="#home" aria-label="Agência Criativa Web, início">
-                <span class="logo-marca" aria-hidden="true">✳</span>
-                <span>criativa<span class="logo-ponto">.</span><small>AGÊNCIA WEB</small></span>
+                <span class="logo__marca" aria-hidden="true">✳</span>
+                <span>criativa<span class="logo__ponto">.</span><small class="logo__subtitulo">AGÊNCIA WEB</small></span>
             </a>
-            <nav aria-label="Menu principal">
+            <nav class="cabecalho__navegacao" aria-label="Menu principal">
                 <ul class="menu">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#sobre">Sobre nós</a></li>
-                    <li><a href="#servicos">Serviços</a></li>
-                    <li><a href="#depoimentos">Depoimentos</a></li>
-                    <li><a class="menu-contato" href="#contato">Contato</a></li>
+                    <li><a class="menu__link" href="#home">Home</a></li>
+                    <li><a class="menu__link" href="#sobre">Sobre nós</a></li>
+                    <li><a class="menu__link" href="#servicos">Serviços</a></li>
+                    <li><a class="menu__link" href="#depoimentos">Depoimentos</a></li>
+                    <li><a class="menu__link menu__link--contato" href="#contato">Contato</a></li>
                 </ul>
             </nav>
         </div>
@@ -33,38 +33,38 @@
     <main id="conteudo">
         <!-- HOME: o srcset oferece versões otimizadas da mesma imagem. -->
         <section id="home" class="hero" aria-labelledby="titulo-home">
-            <div class="container hero-grid">
-                <div class="hero-texto">
+            <div class="container hero__grid">
+                <div class="hero__texto">
                     <p class="rotulo">ESTÚDIO DE DESIGN DIGITAL</p>
-                    <h1 id="titulo-home">Boas ideias.<br> <em>Grandes experiências.</em></h1>
-                    <p>Unimos design, estratégia e tecnologia para transformar sua marca em uma presença digital que realmente conecta.</p>
-                    <a class="botao" href="#servicos">Explore nossos serviços <span aria-hidden="true">↗</span></a>
+                    <h1 id="titulo-home">Boas ideias.<br> <em class="hero__destaque">Grandes experiências.</em></h1>
+                    <p class="hero__descricao">Unimos design, estratégia e tecnologia para transformar sua marca em uma presença digital que realmente conecta.</p>
+                    <a class="botao botao--hero" href="#servicos">Explore nossos serviços <span aria-hidden="true">↗</span></a>
                 </div>
-                <figure class="hero-foto">
-                    <img src="imagens/estudio-960.webp"
+                <figure class="hero__foto">
+                    <img class="hero__imagem" src="imagens/estudio-960.webp"
                          srcset="imagens/estudio-480.webp 480w, imagens/estudio-960.webp 960w, imagens/estudio-1440.webp 1440w"
                          sizes="(max-width: 48rem) 92vw, (max-width: 75rem) 45vw, 33rem"
                          width="1440" height="960"
                          alt="Estúdio de design com computador, materiais criativos e iluminação natural"
                          fetchpriority="high">
-                    <figcaption>Do conceito à experiência digital.</figcaption>
+                    <figcaption class="hero__legenda">Do conceito à experiência digital.</figcaption>
                 </figure>
             </div>
         </section>
 
         <!-- SOBRE: descrição e valores da agência. -->
-        <section id="sobre" class="secao">
-            <div class="container sobre-grid">
+        <section id="sobre" class="secao sobre">
+            <div class="container sobre__grid">
                 <div>
                     <p class="rotulo">SOBRE NÓS</p>
                     <h2>Criatividade com propósito.</h2>
                 </div>
-                <div class="sobre-texto">
+                <div class="sobre__texto">
                     <p>Somos uma agência fictícia de design digital que acredita no poder das boas ideias. Criamos soluções que combinam estética e funcionalidade, com atenção às necessidades de cada negócio.</p>
-                    <ul class="valores">
-                        <li>Design centrado em pessoas</li>
-                        <li>Colaboração e transparência</li>
-                        <li>Qualidade em cada detalhe</li>
+                    <ul class="sobre__valores">
+                        <li class="sobre__valor">Design centrado em pessoas</li>
+                        <li class="sobre__valor">Colaboração e transparência</li>
+                        <li class="sobre__valor">Qualidade em cada detalhe</li>
                     </ul>
                 </div>
             </div>
@@ -75,42 +75,42 @@
             <div class="container">
                 <p class="rotulo">O QUE FAZEMOS</p>
                 <h2>Design para ir mais longe.</h2>
-                <p class="introducao">Da identidade visual ao ambiente digital, ajudamos sua marca a dar o próximo passo.</p>
-                <div class="servicos-grid">
+                <p class="servicos__introducao">Da identidade visual ao ambiente digital, ajudamos sua marca a dar o próximo passo.</p>
+                <div class="servicos__grid">
                     <article class="card">
-                        <span class="icone" aria-hidden="true">▱</span>
+                        <span class="card__icone" aria-hidden="true">▱</span>
                         <h3>Web design</h3>
-                        <p>Sites modernos, responsivos e intuitivos, pensados para transformar visitantes em clientes.</p>
+                        <p class="card__descricao">Sites modernos, responsivos e intuitivos, pensados para transformar visitantes em clientes.</p>
                     </article>
                     <article class="card">
-                        <span class="icone" aria-hidden="true">✳</span>
+                        <span class="card__icone" aria-hidden="true">✳</span>
                         <h3>Branding</h3>
-                        <p>Identidades visuais que traduzem a personalidade da sua marca em cada ponto de contato.</p>
+                        <p class="card__descricao">Identidades visuais que traduzem a personalidade da sua marca em cada ponto de contato.</p>
                     </article>
                     <article class="card">
-                        <span class="icone" aria-hidden="true">↗</span>
+                        <span class="card__icone" aria-hidden="true">↗</span>
                         <h3>Marketing digital</h3>
-                        <p>Estratégias e conteúdos relevantes para aproximar seu negócio das pessoas certas.</p>
+                        <p class="card__descricao">Estratégias e conteúdos relevantes para aproximar seu negócio das pessoas certas.</p>
                     </article>
                 </div>
             </div>
         </section>
 
         <!-- DEPOIMENTOS: exemplos fictícios para atender ao exercício. -->
-        <section id="depoimentos" class="secao">
+        <section id="depoimentos" class="secao depoimentos">
             <div class="container">
                 <p class="rotulo">DEPOIMENTOS</p>
                 <h2>Quem cria junto, cresce junto.</h2>
-                <div class="depoimentos-grid">
+                <div class="depoimentos__grid">
                     <figure class="depoimento">
-                        <span class="aspas" aria-hidden="true">“</span>
-                        <blockquote>O novo site trouxe uma apresentação muito mais profissional para nossa marca. A experiência foi excelente do início ao fim.</blockquote>
-                        <figcaption><strong>Mariana Alves</strong><span>Cliente fictícia · Aurora Studio</span></figcaption>
+                        <span class="depoimento__aspas" aria-hidden="true">“</span>
+                        <blockquote class="depoimento__texto">O novo site trouxe uma apresentação muito mais profissional para nossa marca. A experiência foi excelente do início ao fim.</blockquote>
+                        <figcaption class="depoimento__autor"><strong>Mariana Alves</strong><span class="depoimento__cargo">Cliente fictícia · Aurora Studio</span></figcaption>
                     </figure>
                     <figure class="depoimento">
-                        <span class="aspas" aria-hidden="true">“</span>
-                        <blockquote>A equipe entendeu nossa proposta e criou uma identidade que realmente representa quem somos. Recomendo!</blockquote>
-                        <figcaption><strong>Lucas Ribeiro</strong><span>Cliente fictício · Horizonte Criativo</span></figcaption>
+                        <span class="depoimento__aspas" aria-hidden="true">“</span>
+                        <blockquote class="depoimento__texto">A equipe entendeu nossa proposta e criou uma identidade que realmente representa quem somos. Recomendo!</blockquote>
+                        <figcaption class="depoimento__autor"><strong>Lucas Ribeiro</strong><span class="depoimento__cargo">Cliente fictício · Horizonte Criativo</span></figcaption>
                     </figure>
                 </div>
             </div>
@@ -118,40 +118,40 @@
 
         <!-- CONTATO: validação nativa do HTML, sem JavaScript nem backend. -->
         <section id="contato" class="secao contato">
-            <div class="container contato-grid">
+            <div class="container contato__grid">
                 <div>
-                    <p class="rotulo">VAMOS CONVERSAR?</p>
+                    <p class="rotulo rotulo--claro">VAMOS CONVERSAR?</p>
                     <h2>Seu próximo projeto começa aqui.</h2>
-                    <p>Conte um pouco sobre sua ideia e vamos imaginar novas possibilidades.</p>
-                    <address>
-                        <p><strong>Endereço</strong><br>Rua Criativa, 100 — Centro, Chapecó/SC (fictício)</p>
-                        <p><strong>Telefone</strong><br>(49) 0000-0000 (fictício)</p>
-                        <p><strong>E-mail</strong><br>contato@criativa.example</p>
+                    <p class="contato__descricao">Conte um pouco sobre sua ideia e vamos imaginar novas possibilidades.</p>
+                    <address class="contato__endereco">
+                        <p><strong class="contato__rotulo">Endereço</strong><br>Rua Criativa, 100 — Centro, Chapecó/SC (fictício)</p>
+                        <p><strong class="contato__rotulo">Telefone</strong><br>(49) 0000-0000 (fictício)</p>
+                        <p><strong class="contato__rotulo">E-mail</strong><br>contato@criativa.example</p>
                     </address>
                 </div>
 
                 <!-- Sem atributos name: a demonstração não transmite os valores digitados. -->
                 <form class="formulario" action="#confirmacao" method="get">
-                    <h3>Conte sua ideia</h3>
-                    <label for="nome">Nome</label>
-                    <input type="text" id="nome" placeholder="Seu nome" autocomplete="name" required>
-                    <label for="email">E-mail</label>
-                    <input type="email" id="email" placeholder="seu@email.com" autocomplete="email" required>
-                    <label for="mensagem">Mensagem</label>
-                    <textarea id="mensagem" rows="5" placeholder="Como podemos ajudar?" required></textarea>
-                    <button class="botao" type="submit">Enviar mensagem <span aria-hidden="true">↗</span></button>
-                    <p class="nota">Formulário demonstrativo. Nenhuma mensagem é enviada.</p>
-                    <p id="confirmacao" class="confirmacao" role="status">Formulário validado! Esta é uma demonstração, sem envio de dados.</p>
+                    <h3 class="formulario__titulo">Conte sua ideia</h3>
+                    <label class="formulario__rotulo" for="nome">Nome</label>
+                    <input class="formulario__campo" type="text" id="nome" placeholder="Seu nome" autocomplete="name" required>
+                    <label class="formulario__rotulo" for="email">E-mail</label>
+                    <input class="formulario__campo" type="email" id="email" placeholder="seu@email.com" autocomplete="email" required>
+                    <label class="formulario__rotulo" for="mensagem">Mensagem</label>
+                    <textarea class="formulario__campo formulario__campo--mensagem" id="mensagem" rows="5" placeholder="Como podemos ajudar?" required></textarea>
+                    <button class="botao botao--envio" type="submit">Enviar mensagem <span aria-hidden="true">↗</span></button>
+                    <p class="formulario__nota">Formulário demonstrativo. Nenhuma mensagem é enviada.</p>
+                    <p id="confirmacao" class="formulario__confirmacao" role="status">Formulário validado! Esta é uma demonstração, sem envio de dados.</p>
                 </form>
             </div>
         </section>
     </main>
 
     <footer class="rodape">
-        <div class="container rodape-flex">
-            <a class="logo" href="#home"><span class="logo-marca" aria-hidden="true">✳</span> criativa.</a>
-            <p>© 2026 Agência Criativa Web · Projeto acadêmico fictício.</p>
-            <a href="#home">Voltar ao topo ↑</a>
+        <div class="container rodape__conteudo">
+            <a class="logo logo--rodape" href="#home"><span class="logo__marca logo__marca--clara" aria-hidden="true">✳</span> criativa.</a>
+            <p class="rodape__direitos">© 2026 Agência Criativa Web · Projeto acadêmico fictício.</p>
+            <a class="rodape__link" href="#home">Voltar ao topo ↑</a>
         </div>
     </footer>
 </body>

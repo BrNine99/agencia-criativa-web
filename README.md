@@ -17,3 +17,6 @@ Abra `index.html` no navegador. Se preferir, use a extensão Live Server do VS C
 - O banner, depoimentos e contato passam para uma coluna até 48rem.
 
 O formulário valida campos obrigatórios e formato de e-mail no navegador. Ao enviar, mostra uma confirmação demonstrativa usando CSS :target. Os campos não têm atributo name porque não devem transmitir os dados digitados. Os contatos e depoimentos são fictícios.
+
+## Refatoração BEM
+Classes organizadas por bloco, elemento e modificador. Seletores de componentes substituídos por classes diretas; regras compartilhadas de cards e grids agrupadas. IDs preservados para navegação, acessibilidade e confirmação do formulário. Breakpoints originais mantidos.
