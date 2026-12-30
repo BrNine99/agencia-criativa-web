@@ -1,0 +1,81 @@
+@use "variaveis" as v;
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: v.$fundo;
+    color: v.$texto;
+    font-family: v.$fonte;
+    font-size: v.$espacamento;
+    line-height: 1.65;
+}
+
+h1, h2, h3, p, figure, blockquote {
+    margin: 0;
+}
+
+h1, h2, h3 {
+    line-height: 1.12;
+    letter-spacing: -0.045em;
+}
+
+h1 {
+    font-size: clamp(2.7rem, 5.4vw, 5rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+h3 {
+    font-size: 1.45rem;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 0.18rem solid #b78bff;
+    outline-offset: 0.2rem;
+}
+
+.container {
+    width: 92%;
+    max-width: 75rem;
+    margin-inline: auto;
+}
+
+.secao {
+    padding-block: clamp(3.5rem, 7vw, 6.5rem);
+}
+
+.pular {
+    position: absolute;
+    left: v.$espacamento;
+    top: -10rem;
+    padding: 0.6rem v.$espacamento;
+    background: v.$branco;
+    z-index: 5;
+    &:focus {
+        top: v.$espacamento;
+    }
+}

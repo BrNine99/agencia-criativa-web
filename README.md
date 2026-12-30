@@ -1,22 +1,81 @@
 # Agência Criativa Web
 
-Site institucional fictício — exercício de HTML5 e CSS3, sem frameworks, JavaScript ou backend.
+Projeto desenvolvido durante o curso de desenvolvimento Full Stack. O objetivo é criar um site responsivo para uma agência fictícia e aplicar os conhecimentos adquiridos ao longo dos módulos.
 
-## Executar
-Abra `index.html` no navegador. Se preferir, use a extensão Live Server do VS Code.
+Nesta etapa, reorganizei os estilos do projeto utilizando SASS, mantendo a metodologia BEM e o layout anterior.
 
-## Estrutura
-- `index.html`: HTML semântico, navegação, seções, formulário e imagem responsiva.
-- `estilos.css`: variáveis, Flexbox, CSS Grid, unidades relativas e media queries.
-- `imagens/`: três resoluções WebP de uma imagem original do estúdio.
+## Tecnologias utilizadas
 
-## Responsividade
-- Desktop: serviços em três colunas.
-- Tablet (até 64rem): duas colunas de serviços e menu reorganizado.
-- Celular (até 34rem): uma coluna de serviços.
-- O banner, depoimentos e contato passam para uma coluna até 48rem.
+- HTML5
+- CSS3
+- SASS (SCSS)
+- Node.js e npm
+- Git e GitHub
 
-O formulário valida campos obrigatórios e formato de e-mail no navegador. Ao enviar, mostra uma confirmação demonstrativa usando CSS :target. Os campos não têm atributo name porque não devem transmitir os dados digitados. Os contatos e depoimentos são fictícios.
+## O que foi desenvolvido
 
-## Refatoração BEM
-Classes organizadas por bloco, elemento e modificador. Seletores de componentes substituídos por classes diretas; regras compartilhadas de cards e grids agrupadas. IDs preservados para navegação, acessibilidade e confirmação do formulário. Breakpoints originais mantidos.
+- Organização do CSS em arquivos parciais (partials).
+- Utilização de variáveis para cores, fontes e espaçamentos.
+- Criação de mixins reutilizáveis.
+- Utilização de operadores matemáticos.
+- Aninhamento de seletores com SASS.
+- Padronização das classes com a metodologia BEM.
+- Manutenção do layout responsivo.
+
+## Estrutura do projeto
+
+```text
+agencia-criativa-web/
+├── css/
+│   └── estilos.css
+├── scss/
+│   ├── _base.scss
+│   ├── _variaveis.scss
+│   ├── _mixins.scss
+│   ├── _layout.scss
+│   ├── _componentes.scss
+│   └── estilos.scss
+├── imagens/
+├── index.html
+├── package.json
+├── .gitignore
+└── README.md
+```
+
+## Como executar o projeto
+
+É necessário ter o Node.js instalado.
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Compile os arquivos SCSS:
+
+```bash
+npm run build
+```
+
+Para compilar automaticamente durante o desenvolvimento:
+
+```bash
+npm run watch
+```
+
+Após a compilação, abra o arquivo `index.html` no navegador ou utilize a extensão Live Server do VS Code.
+
+## Aprendizados
+
+Durante o desenvolvimento deste exercício, aprendi a organizar os estilos de um projeto utilizando SASS, dividir o código em arquivos menores e reutilizar estilos através de variáveis e mixins.
+
+Também pratiquei a metodologia BEM, buscando manter o código mais organizado, padronizado e fácil de dar manutenção.
+
+## Sobre o projeto
+
+Este projeto foi desenvolvido para fins acadêmicos. A agência é fictícia e o formulário de contato é apenas demonstrativo.
+
+---
+
+Desenvolvido por Rafael Junior.

@@ -1,0 +1,12 @@
+{
+  "name": "agencia-criativa-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "sass --no-source-map scss/estilos.scss css/estilos.css",
+    "watch": "sass --watch --no-source-map scss/estilos.scss css/estilos.css"
+  },
+  "devDependencies": {
+    "sass": "^1.83.0"
+  }
+}
