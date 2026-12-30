@@ -7,6 +7,10 @@
     font-weight: bold;
     letter-spacing: 0.16em;
     margin-bottom: v.$espacamento;
+
+    &--claro {
+        color: v.$rotulo-claro;
+    }
 }
 
 .botao {
@@ -22,8 +26,13 @@
     font-weight: bold;
     cursor: pointer;
     transition: background 0.2s;
+
     &:hover {
-        background: #44218c;
+        background: v.$roxo-escuro;
+    }
+
+    &--envio {
+        margin-top: v.$espacamento;
     }
 }
 
@@ -35,21 +44,28 @@
     line-height: 0.9;
     font-weight: bold;
     letter-spacing: -0.06em;
+
     &__subtitulo {
         display: block;
         margin-top: 0.6em;
         font-size: 0.58rem;
         letter-spacing: 0.15em;
     }
-}
 
-.logo__marca, .logo__ponto {
-    color: v.$roxo;
-}
+    &__marca, &__ponto {
+        color: v.$roxo;
+    }
 
-.logo {
     &__marca {
         font-size: 2rem;
+    }
+
+    &--rodape {
+        font-size: 1.3rem;
+    }
+
+    &__marca--clara {
+        color: v.$marca-clara;
     }
 }
 
@@ -62,22 +78,22 @@
     list-style: none;
     padding: 0;
     margin: 0;
+
     &__link {
         font-size: 0.9rem;
         font-weight: bold;
-    }
-}
 
-.menu__link {
-    &:hover {
-        color: v.$roxo;
-    }
-    &--contato {
-        display: inline-block;
-        border: 0.0625rem solid v.$roxo;
-        border-radius: 2rem;
-        padding: 0.55em 1.1em;
-        color: v.$roxo;
+        &:hover {
+            color: v.$roxo;
+        }
+
+        &--contato {
+            display: inline-block;
+            border: 0.0625rem solid v.$roxo;
+            border-radius: 2rem;
+            padding: 0.55em 1.1em;
+            color: v.$roxo;
+        }
     }
 }
 
@@ -85,6 +101,7 @@
     @include m.painel;
     background: v.$branco;
     padding: clamp(1.4rem, 3vw, 2.3rem);
+
     &__icone {
         display: grid;
         place-items: center;
@@ -97,6 +114,7 @@
         line-height: 1;
         margin-bottom: 1.5rem;
     }
+
     &__descricao {
         color: v.$muted;
         margin-top: v.$espacamento * 0.75;
@@ -108,30 +126,30 @@
     display: flex;
     flex-direction: column;
     padding: clamp(1.5rem, 3vw, 2.5rem);
+
     &__aspas {
         color: v.$roxo;
         font-family: v.$fonte-citacao;
         font-size: 4rem;
         line-height: 0.8;
     }
+
     &__texto {
         font-size: 1.1rem;
         margin-bottom: 1.5rem;
     }
+
     &__autor {
         margin-top: auto;
         display: flex;
         flex-direction: column;
         gap: 0.15rem;
     }
+
     &__cargo {
         color: v.$muted;
         font-size: 0.85rem;
     }
-}
-
-.rotulo--claro {
-    color: #d7c2ff;
 }
 
 .formulario {
@@ -141,108 +159,69 @@
     border-radius: v.$espacamento;
     display: flex;
     flex-direction: column;
+
     &__titulo {
         margin-bottom: 0.6rem;
     }
+
     &__rotulo {
         font-weight: bold;
         font-size: 0.9rem;
         margin: 0.8rem 0 0.3rem;
     }
+
     &__campo {
         width: 100%;
         min-width: 0;
         padding: 0.8em;
-        border: 0.0625rem solid #c6c0ce;
+        border: 0.0625rem solid v.$borda-campo;
         border-radius: 0.45rem;
         color: v.$texto;
-        background: #faf9fc;
+        background: v.$fundo-campo;
     }
+
     &__campo--mensagem {
         resize: vertical;
     }
-}
 
-.botao--envio {
-    margin-top: v.$espacamento;
-}
-
-.formulario {
     &__nota {
         color: v.$muted;
         font-size: 0.8rem;
         margin-top: 0.65rem;
     }
+
     &__confirmacao {
         display: none;
-        background: #edf6e9;
-        color: #24572c;
+        background: v.$fundo-confirmacao;
+        color: v.$texto-confirmacao;
         padding: 0.8rem;
         margin-top: v.$espacamento;
         border-radius: 0.45rem;
+        &:target {
+            display: block;
+        }
     }
 }
 
-.formulario__confirmacao:target {
-    display: block;
-}
-
-.logo {
-    &--rodape {
-        font-size: 1.3rem;
-    }
-    &__marca--clara {
-        color: #c9adff;
-    }
-}
-
-// Responsividade após todos os estilos principais
-@include m.responsivo(v.$tablet) {
-    .cabecalho__barra {
-    flex-wrap: wrap;
-    justify-content: center;
-}
-    .cabecalho__navegacao {
-    width: 100%;
-}
-    .servicos__grid {
-    grid-template-columns: repeat(2, 1fr);
-}
-}
+// Ajustes responsivos dos componentes
 @include m.responsivo(v.$mobile) {
-    .hero {
-    min-height: auto;
-}
-    .hero__grid, .sobre__grid, .contato__grid, .depoimentos__grid {
-    grid-template-columns: 1fr;
-}
-    .hero__foto {
-    transform: none;
-}
     .menu {
-    gap: 0.4rem v.$espacamento;
+        gap: 0.4rem v.$espacamento;
+    }
 }
-    .rodape__conteudo {
-    flex-direction: column;
-    align-items: flex-start;
-}
-}
+
 @include m.responsivo(v.$mobile-pequeno) {
-    .servicos__grid {
-    grid-template-columns: 1fr;
-}
     .menu__link {
-    font-size: 0.83rem;
-}
+        font-size: 0.83rem;
+    }
+
     .botao--hero {
-    width: 100%;
+        width: 100%;
+    }
 }
-}
+
 @media (prefers-reduced-motion: reduce) {
-    html {
-    scroll-behavior: auto;
-}
     .botao {
-    transition: none;
-}
+        transition: none;
+    }
 }

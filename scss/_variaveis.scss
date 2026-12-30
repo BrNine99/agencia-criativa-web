@@ -1,4 +1,4 @@
-// Tokens de design
+// Cores principais
 $fundo: #faf9f6;
 $texto: #211b32;
 $muted: #575166;
@@ -6,9 +6,31 @@ $roxo: #6238ba;
 $roxo-claro: #eae2fa;
 $borda: #e2dde9;
 $branco: #fff;
+
+// Cores complementares
+$foco: #b78bff;
+$roxo-escuro: #44218c;
+$rotulo-claro: #d7c2ff;
+$borda-campo: #c6c0ce;
+$fundo-campo: #faf9fc;
+$fundo-confirmacao: #edf6e9;
+$texto-confirmacao: #24572c;
+$marca-clara: #c9adff;
+$fundo-servicos: #f0edf5;
+$fundo-contato: #241b36;
+$descricao-contato: #d3cce0;
+$endereco-contato: #e6dff0;
+$fundo-rodape: #181124;
+$texto-rodape: #e7e1ef;
+
+// Tipografia
 $fonte: Arial, Helvetica, sans-serif;
 $fonte-citacao: Georgia, serif;
+
+// Espaçamento
 $espacamento: 1rem;
+
+// Breakpoints
 $tablet: 64rem;
 $mobile: 48rem;
 $mobile-pequeno: 34rem;

@@ -78,6 +78,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   top: 1rem;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
 .cabecalho {
   background: #faf9f6;
   border-bottom: 0.0625rem solid #e2dde9;
@@ -144,7 +149,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   padding-left: 1.2em;
   margin: 1rem 0 0;
 }
-
 .sobre__valor::marker {
   color: #6238ba;
 }
@@ -209,17 +213,51 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   flex-wrap: wrap;
   gap: 1rem;
 }
-
 .rodape__direitos, .rodape__link {
   font-size: 0.85rem;
 }
 
+@media (max-width: 64rem) {
+  .cabecalho__barra {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .cabecalho__navegacao {
+    width: 100%;
+  }
+  .servicos__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 48rem) {
+  .hero {
+    min-height: auto;
+  }
+  .hero__grid, .sobre__grid, .contato__grid, .depoimentos__grid {
+    grid-template-columns: 1fr;
+  }
+  .hero__foto {
+    transform: none;
+  }
+  .rodape__conteudo {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+@media (max-width: 34rem) {
+  .servicos__grid {
+    grid-template-columns: 1fr;
+  }
+}
 .rotulo {
   color: #6238ba;
   font-size: 0.76rem;
   font-weight: bold;
   letter-spacing: 0.16em;
   margin-bottom: 1rem;
+}
+.rotulo--claro {
+  color: #d7c2ff;
 }
 
 .botao {
@@ -239,6 +277,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .botao:hover {
   background: #44218c;
 }
+.botao--envio {
+  margin-top: 1rem;
+}
 
 .logo {
   display: inline-flex;
@@ -255,13 +296,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   font-size: 0.58rem;
   letter-spacing: 0.15em;
 }
-
 .logo__marca, .logo__ponto {
   color: #6238ba;
 }
-
 .logo__marca {
   font-size: 2rem;
+}
+.logo--rodape {
+  font-size: 1.3rem;
+}
+.logo__marca--clara {
+  color: #c9adff;
 }
 
 .menu {
@@ -278,7 +323,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   font-size: 0.9rem;
   font-weight: bold;
 }
-
 .menu__link:hover {
   color: #6238ba;
 }
@@ -341,10 +385,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   font-size: 0.85rem;
 }
 
-.rotulo--claro {
-  color: #d7c2ff;
-}
-
 .formulario {
   background: #fff;
   color: #211b32;
@@ -373,11 +413,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .formulario__campo--mensagem {
   resize: vertical;
 }
-
-.botao--envio {
-  margin-top: 1rem;
-}
-
 .formulario__nota {
   color: #575166;
   font-size: 0.8rem;
@@ -391,52 +426,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   margin-top: 1rem;
   border-radius: 0.45rem;
 }
-
 .formulario__confirmacao:target {
   display: block;
 }
 
-.logo--rodape {
-  font-size: 1.3rem;
-}
-.logo__marca--clara {
-  color: #c9adff;
-}
-
-@media (max-width: 64rem) {
-  .cabecalho__barra {
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .cabecalho__navegacao {
-    width: 100%;
-  }
-  .servicos__grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
 @media (max-width: 48rem) {
-  .hero {
-    min-height: auto;
-  }
-  .hero__grid, .sobre__grid, .contato__grid, .depoimentos__grid {
-    grid-template-columns: 1fr;
-  }
-  .hero__foto {
-    transform: none;
-  }
   .menu {
     gap: 0.4rem 1rem;
   }
-  .rodape__conteudo {
-    flex-direction: column;
-    align-items: flex-start;
-  }
 }
 @media (max-width: 34rem) {
-  .servicos__grid {
-    grid-template-columns: 1fr;
-  }
   .menu__link {
     font-size: 0.83rem;
   }
@@ -445,9 +444,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
   .botao {
     transition: none;
   }

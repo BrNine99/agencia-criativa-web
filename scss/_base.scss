@@ -54,7 +54,7 @@ button, input, textarea {
 }
 
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
-    outline: 0.18rem solid #b78bff;
+    outline: 0.18rem solid v.$foco;
     outline-offset: 0.2rem;
 }
 
@@ -77,5 +77,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     z-index: 5;
     &:focus {
         top: v.$espacamento;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
     }
 }

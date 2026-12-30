@@ -4,6 +4,7 @@
 .cabecalho {
     background: v.$fundo;
     border-bottom: 0.0625rem solid v.$borda;
+
     &__barra {
         display: flex;
         justify-content: space-between;
@@ -18,34 +19,40 @@
     display: grid;
     align-items: center;
     padding-block: clamp(3rem, 7vw, 6rem);
+
     &__grid {
         display: grid;
         grid-template-columns: 1.12fr 1fr;
         gap: clamp(2rem, 5vw, 5rem);
         align-items: center;
     }
+
     &__destaque {
         font-style: normal;
         color: v.$roxo;
     }
+
     &__descricao {
         max-width: 34rem;
         color: v.$muted;
         margin: 1.5rem 0 2rem;
         font-size: clamp(v.$espacamento, 1.5vw, 1.2rem);
     }
+
     &__foto {
         background: v.$roxo-claro;
         padding: 0.75rem;
         border-radius: 1.25rem;
         transform: rotate(1.4deg);
     }
+
     &__imagem {
         width: 100%;
         aspect-ratio: 3 / 2;
         object-fit: cover;
         border-radius: 0.8rem;
     }
+
     &__legenda {
         padding: 0.7rem 0.4rem 0.15rem;
         font-size: 0.8rem;
@@ -60,68 +67,75 @@
         gap: clamp(2rem, 6vw, 6rem);
         align-items: start;
     }
+
     &__texto {
         color: v.$muted;
         font-size: 1.05rem;
     }
+
     &__valores {
         padding-left: 1.2em;
         margin: v.$espacamento 0 0;
     }
-}
 
-.sobre__valor::marker {
-    color: v.$roxo;
+    &__valor::marker {
+        color: v.$roxo;
+    }
 }
 
 .servicos {
-    background: #f0edf5;
+    background: v.$fundo-servicos;
+
     &__introducao {
         color: v.$muted;
         margin-top: v.$espacamento;
         max-width: 38rem;
     }
+
     &__grid {
         @include m.grade(3);
     }
 }
 
-.depoimentos {
-    &__grid {
-        @include m.grade(2);
-    }
+.depoimentos__grid {
+    @include m.grade(2);
 }
 
 .contato {
-    background: #241b36;
+    background: v.$fundo-contato;
     color: v.$branco;
+
     &__grid {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: clamp(2rem, 6vw, 6rem);
         align-items: start;
     }
+
     &__descricao {
-        color: #d3cce0;
+        color: v.$descricao-contato;
         margin-top: 1.5rem;
     }
+
     &__endereco {
         font-style: normal;
         margin-top: 2rem;
         display: grid;
         gap: v.$espacamento;
-        color: #e6dff0;
+        color: v.$endereco-contato;
         overflow-wrap: anywhere;
     }
+
     &__rotulo {
         color: v.$branco;
     }
 }
 
 .rodape {
-    background: #181124;
-    color: #e7e1ef;
+    background: v.$fundo-rodape;
+    color: v.$texto-rodape;
     padding-block: 1.5rem;
+
     &__conteudo {
         display: flex;
         justify-content: space-between;
@@ -129,8 +143,49 @@
         flex-wrap: wrap;
         gap: v.$espacamento;
     }
+
+    &__direitos, &__link {
+        font-size: 0.85rem;
+    }
 }
 
-.rodape__direitos, .rodape__link {
-    font-size: 0.85rem;
+// Ajustes responsivos do layout
+@include m.responsivo(v.$tablet) {
+    .cabecalho__barra {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cabecalho__navegacao {
+        width: 100%;
+    }
+
+    .servicos__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@include m.responsivo(v.$mobile) {
+    .hero {
+        min-height: auto;
+    }
+
+    .hero__grid, .sobre__grid, .contato__grid, .depoimentos__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero__foto {
+        transform: none;
+    }
+
+    .rodape__conteudo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@include m.responsivo(v.$mobile-pequeno) {
+    .servicos__grid {
+        grid-template-columns: 1fr;
+    }
 }
